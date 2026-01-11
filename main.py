@@ -1,3 +1,4 @@
+print("Welcome to Student Registration System")
 students = {}
 
 def register_student():
