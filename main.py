@@ -1,4 +1,4 @@
-print("Welcome to Student Registration System")
+print("Hello! Student Registration Portal")
 students = {}
 
 def register_student():
